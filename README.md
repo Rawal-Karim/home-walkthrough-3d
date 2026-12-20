@@ -2,6 +2,8 @@
 
 An interactive 3D walkthrough of the home, with exterior, floor and walk-inside views.
 
+**Open it here: https://rawal-karim.github.io/home-walkthrough-3d/**
+
 ## Run it on your computer
 
 Opening `index.html` directly will not work, because browsers block its code files. Start a small local server instead:
